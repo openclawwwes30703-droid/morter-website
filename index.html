@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MorTer 摩特 | 汽機車生活百貨</title>
+    <meta name="description" content="MorTer 摩特 — 台灣汽機車生活百貨品牌，提供車用手機架、洗車用品、行車安全配件等優質商品。">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; color: #1a1a2e; background: #ffffff; }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #0f0f23 0%, #1a1a3e 50%, #2d1b4e 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero-logo { font-size: 48px; margin-bottom: 10px; }
+        .hero h1 { font-size: 42px; font-weight: 800; margin-bottom: 8px; letter-spacing: 2px; }
+        .hero .subtitle { font-size: 20px; color: #a0aec0; margin-bottom: 30px; }
+        .hero .tagline { font-size: 16px; color: #718096; max-width: 600px; line-height: 1.8; margin-bottom: 40px; }
+        .cta-buttons { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+        .btn { padding: 14px 32px; border-radius: 8px; font-size: 16px; font-weight: 600; text-decoration: none; transition: all 0.3s; display: inline-block; }
+        .btn-primary { background: #e53e3e; color: white; }
+        .btn-primary:hover { background: #c53030; transform: translateY(-2px); }
+        .btn-outline { border: 2px solid #4a5568; color: #cbd5e0; }
+        .btn-outline:hover { border-color: #e53e3e; color: white; }
+
+        /* About */
+        .section { padding: 80px 20px; max-width: 1000px; margin: 0 auto; }
+        .section h2 { font-size: 32px; font-weight: 700; text-align: center; margin-bottom: 16px; }
+        .section .section-sub { text-align: center; color: #718096; margin-bottom: 48px; font-size: 16px; }
+
+        /* Features */
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+        .feature-card { background: #f7fafc; border-radius: 12px; padding: 32px 24px; text-align: center; transition: transform 0.3s; }
+        .feature-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+        .feature-icon { font-size: 40px; margin-bottom: 16px; }
+        .feature-card h3 { font-size: 20px; margin-bottom: 8px; font-weight: 600; }
+        .feature-card p { color: #718096; line-height: 1.6; font-size: 14px; }
+
+        /* Products */
+        .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+        .product-card { background: #f7fafc; border-radius: 12px; padding: 24px; text-align: center; }
+        .product-emoji { font-size: 48px; margin-bottom: 12px; }
+        .product-card h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+        .product-card p { font-size: 13px; color: #718096; }
+
+        /* Contact */
+        .contact { background: #f7fafc; padding: 60px 20px; text-align: center; }
+        .contact h2 { font-size: 28px; margin-bottom: 16px; }
+        .contact p { color: #718096; margin-bottom: 24px; }
+        .contact-links { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        .contact-link { padding: 12px 24px; background: white; border-radius: 8px; text-decoration: none; color: #1a1a2e; font-weight: 500; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: all 0.3s; }
+        .contact-link:hover { transform: translateY(-2px); box-shadow: 0 4px 16px rgba(0,0,0,0.1); }
+
+        /* Footer */
+        footer { background: #0f0f23; color: #718096; padding: 40px 20px; text-align: center; font-size: 14px; }
+        footer a { color: #a0aec0; text-decoration: none; }
+        footer .footer-links { display: flex; gap: 24px; justify-content: center; margin-bottom: 16px; flex-wrap: wrap; }
+
+        @media (max-width: 640px) {
+            .hero h1 { font-size: 28px; }
+            .hero .subtitle { font-size: 16px; }
+            .section h2 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-logo">🐾</div>
+        <h1>MorTer 摩特</h1>
+        <p class="subtitle">汽機車生活百貨</p>
+        <p class="tagline">
+            我們致力於為台灣的車主們提供實用、高品質的汽機車配件與生活用品。
+            從車用手機架到洗車神器，從行車安全配件到車內收納好物，
+            讓每一趟旅程都更安全、更舒適。
+        </p>
+        <div class="cta-buttons">
+            <a href="https://shopee.tw/morter" target="_blank" class="btn btn-primary">蝦皮商城</a>
+            <a href="https://www.youtube.com/@morter2059" target="_blank" class="btn btn-outline">YouTube 頻道</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section">
+        <h2>關於 MorTer</h2>
+        <p class="section-sub">台灣在地品牌，專注於汽機車生活用品</p>
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🚗</div>
+                <h3>汽車配件</h3>
+                <p>手機架、充電器、遮陽用品、車內收納等，讓駕駛體驗更便利舒適。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🏍️</div>
+                <h3>機車配件</h3>
+                <p>減震防盜手機架、杯架、保暖手套、防曬裙等，騎車出門必備好物。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🧽</div>
+                <h3>洗車養護</h3>
+                <p>泡沫噴壺、鍍膜劑、鐵粉去除劑、洗車拖把等，讓愛車煥然一新。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>行車安全</h3>
+                <p>三角警示牌、防身噴霧、安全帶護肩、車用滅火器等安全配備。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🏠</div>
+                <h3>居家生活</h3>
+                <p>拖把組、清潔用品、收納好物等，從車內到家裡都照顧到。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>3C 周邊</h3>
+                <p>快充線、磁吸充電、手機配件等，科技生活一手掌握。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section">
+        <h2>熱銷商品</h2>
+        <p class="section-sub">車主們的愛用好物</p>
+        <div class="products">
+            <div class="product-card">
+                <div class="product-emoji">📱</div>
+                <h3>快扣機車手機架</h3>
+                <p>減震防盜，一秒安裝</p>
+            </div>
+            <div class="product-card">
+                <div class="product-emoji">🧴</div>
+                <h3>電動泡沫噴壺</h3>
+                <p>2.5L 大容量，輕鬆洗車</p>
+            </div>
+            <div class="product-card">
+                <div class="product-emoji">🔺</div>
+                <h3>伸縮三角錐</h3>
+                <p>車輛急用安全警示</p>
+            </div>
+            <div class="product-card">
+                <div class="product-emoji">💺</div>
+                <h3>護腰坐墊</h3>
+                <p>人體工學記憶棉設計</p>
+            </div>
+            <div class="product-card">
+                <div class="product-emoji">🌧️</div>
+                <h3>高階三節式雨刷</h3>
+                <p>靜音清晰，雨天必備</p>
+            </div>
+            <div class="product-card">
+                <div class="product-emoji">🔒</div>
+                <h3>防身噴霧</h3>
+                <p>隨身鑰匙圈款，安心夜歸</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact">
+        <h2>聯絡我們</h2>
+        <p>歡迎透過以下管道聯繫 MorTer 摩特</p>
+        <div class="contact-links">
+            <a href="mailto:morter1@morter.world" class="contact-link">📧 morter1@morter.world</a>
+            <a href="https://www.facebook.com/morterlife" target="_blank" class="contact-link">📘 Facebook 粉專</a>
+            <a href="https://www.youtube.com/@morter2059" target="_blank" class="contact-link">🎬 YouTube 頻道</a>
+            <a href="https://shopee.tw/morter" target="_blank" class="contact-link">🛒 蝦皮商城</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="https://shopee.tw/morter">商城</a>
+            <a href="https://www.facebook.com/morterlife">Facebook</a>
+            <a href="https://www.youtube.com/@morter2059">YouTube</a>
+            <a href="https://www.instagram.com/morter2059">Instagram</a>
+        </div>
+        <p>&copy; 2024-2026 MorTer 摩特 | 汽機車生活百貨. All rights reserved.</p>
+        <p style="margin-top: 8px;">morter1@morter.world | 台灣</p>
+    </footer>
+
+</body>
+</html>
